@@ -24,3 +24,9 @@ Rebuilt my previous portfolio page that I made on wix.com during my university y
 
 \- Added a navigation element to redirect to various webpages of my portfolio
 
+\- Added name and title as headers
+
+\- Added a small introduction
+
+\- Added a background image
+
