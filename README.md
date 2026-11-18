@@ -26,7 +26,9 @@ Rebuilt my previous portfolio page that I made on wix.com during my university y
 
 \- Added name and title as headers
 
-\- Added a small introduction
+\- Added a placeholder introduction
 
 \- Added a background image
+
+\- Added footer with additional website navigation
 
