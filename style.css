@@ -171,6 +171,36 @@ figcaption {
     }
 }
 
+/* Contact Form Style */
+
+.contact {
+    background-color: rgb(50, 50, 50);
+    padding: 20px;
+    margin: 250px auto;
+    margin-bottom: 32.2vh;
+    max-width: 500px;
+    border-radius: 8px;
+    display: flex;
+    box-shadow: 2px 1px 15px #87cc67;
+}
+
+.contact h2 {
+    padding: 0;
+    margin: 0;
+    font-size: 24px;
+}
+
+.contact form {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.contact input {
+    font-size: 18px;
+    color: #848484;
+    line-height: 1.6;
+}
+
 /* Footer Style */
 
 footer {
